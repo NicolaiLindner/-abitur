@@ -1,0 +1,310 @@
+{
+    "name": "Mathematik Abitur Bayern",
+    "children": [
+      {
+        "name": "Analysis",
+        "children": [
+          {
+            "name": "Funktionen-Grundlagen",
+            "children": [
+              { "name": "Funktionsbegriffe (Definitionsbereich, Wertebereich, Graph)" },
+              { "name": "Lineare Funktionen" },
+              { "name": "Quadratische Funktionen" },
+              { "name": "Ganzrationale Funktionen höherer Ordnung" },
+              { "name": "Potenz- und Wurzelfunktionen" },
+              { "name": "Exponentialfunktionen (natürliche Exponentialfunktion)" },
+              { "name": "Logarithmusfunktionen (natürliche Logarithmusfunktion)" },
+              { "name": "Trigonometrische Funktionen (Sinus, Kosinus)" },
+              { "name": "Symmetrie und Periodizität" },
+              { "name": "Monotonie" },
+              { "name": "Asymptoten (waagrecht, senkrecht, schräg)" }
+            ]
+          },
+          {
+            "name": "Differentialrechnung",
+            "children": [
+              { "name": "Grenzwerte und Stetigkeit" },
+              { "name": "Ableitung als Grenzwert des Differenzenquotienten" },
+              { "name": "Ableitungsregeln (Summen-, Produkt-, Quotienten-, Kettenregel)" },
+              { "name": "Ableitung von Potenzfunktionen" },
+              { "name": "Ableitung von Exponentialfunktionen" },
+              { "name": "Ableitung von Logarithmusfunktionen" },
+              { "name": "Ableitung trigonometrischer Funktionen" },
+              { "name": "Tangenten- und Normalengleichungen" },
+              {
+                "name": "Kurvendiskussion",
+                "children": [
+                  { "name": "Nullstellen" },
+                  { "name": "Extrempunkte (Hoch-, Tief-, Sattelpunkt)" },
+                  { "name": "Monotonieverhalten" },
+                  { "name": "Krümmungsverhalten" },
+                  { "name": "Wendepunkte" }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Integralrechnung",
+            "children": [
+              { "name": "Unbestimmtes Integral (Stammfunktionen)" },
+              { "name": "Bestimmtes Integral als Flächenbilanz" },
+              { "name": "Grundlegende Integrationsregeln (Summen-, Potenzregel)" },
+              { "name": "Substitution (im Schulkontext)" },
+              {
+                "name": "Flächenberechnungen",
+                "children": [
+                  { "name": "Fläche zwischen Graph und x-Achse" },
+                  { "name": "Fläche zwischen zwei Graphen" }
+                ]
+              },
+              {
+                "name": "Sachkontexte",
+                "children": [
+                  { "name": "Bestand aus Änderungsrate (Weg aus Geschwindigkeit, Population aus Wachstumsrate)" },
+                  { "name": "Volumen von Rotationskörpern um die x-Achse" }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Zusammenhang Differential- und Integralrechnung",
+            "children": [
+              { "name": "Hauptsatz der Differential- und Integralrechnung" },
+              { "name": "Integralfunktion (Flächenfunktion)" },
+              { "name": "Zusammenhang Graph f und Graph der Integralfunktion" }
+            ]
+          },
+          {
+            "name": "Anwendungen der Analysis",
+            "children": [
+              { "name": "Extremwertaufgaben in Geometrie" },
+              { "name": "Extremwertaufgaben in Physik" },
+              { "name": "Extremwertaufgaben in Wirtschaft (Gewinn, Kosten)" },
+              { "name": "Steckbriefaufgaben (Funktion aus Bedingungen bestimmen)" },
+              { "name": "Kurvenscharen und Ortslinien" },
+              {
+                "name": "Wachstums- und Zerfallsprozesse",
+                "children": [
+                  { "name": "Zinseszins" },
+                  { "name": "Radioaktiver Zerfall" },
+                  { "name": "Populationsmodelle" }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Erweiterte Analysis-Themen",
+            "children": [
+              { "name": "Folgen (Konvergenzgrundlagen)" },
+              { "name": "Einfachere Reihen (z. B. geometrische Reihe)" },
+              { "name": "Komplexe Zahlen (Grundlagen, falls Kurswahl)" }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Analytische Geometrie / Lineare Algebra",
+        "children": [
+          {
+            "name": "Vektoren im Raum",
+            "children": [
+              { "name": "Ortsvektoren und freie Vektoren" },
+              { "name": "Addition, Subtraktion, Skalarmultiplikation" },
+              { "name": "Lineare Kombinationen" },
+              { "name": "Skalarprodukt" },
+              { "name": "Länge von Vektoren" },
+              { "name": "Winkel zwischen Vektoren" }
+            ]
+          },
+          {
+            "name": "Geraden im Raum",
+            "children": [
+              { "name": "Parametergleichung einer Geraden" },
+              { "name": "Stützvektor und Richtungsvektor" },
+              {
+                "name": "Lagebeziehungen von Geraden",
+                "children": [
+                  { "name": "Schneidend" },
+                  { "name": "Parallel" },
+                  { "name": "Identisch" },
+                  { "name": "Windschief" }
+                ]
+              },
+              { "name": "Schnittpunkt zweier Geraden" },
+              { "name": "Abstand Punkt–Gerade" }
+            ]
+          },
+          {
+            "name": "Ebenen im Raum",
+            "children": [
+              { "name": "Parameterform der Ebene" },
+              { "name": "Normalenform der Ebene" },
+              { "name": "Koordinatenform der Ebene" },
+              { "name": "Umformen zwischen Darstellungsformen" },
+              {
+                "name": "Lagebeziehungen",
+                "children": [
+                  { "name": "Punkt in Ebene" },
+                  { "name": "Gerade in Ebene" },
+                  { "name": "Gerade parallel zu Ebene" },
+                  { "name": "Schnitt Gerade–Ebene" },
+                  { "name": "Ebenen parallel" },
+                  { "name": "Ebenen schneiden sich (Schnittgerade)" },
+                  { "name": "Orthogonale Ebenen" }
+                ]
+              },
+              { "name": "Abstand Punkt–Ebene" },
+              { "name": "Abstand paralleler Ebenen" }
+            ]
+          },
+          {
+            "name": "Geometrische Anwendungen im Raum",
+            "children": [
+              { "name": "Dreiecke und Vierecke im Raum" },
+              { "name": "Tetraeder und Pyramiden" },
+              { "name": "Quader und Prismen" },
+              { "name": "Flächeninhalte mit Vektoren" },
+              { "name": "Volumenberechnung mit Vektoren (z. B. Spatprodukt, falls behandelt)" },
+              { "name": "Winkel zwischen Geraden, Ebenen und Gerade–Ebene" }
+            ]
+          },
+          {
+            "name": "Lineare Gleichungssysteme",
+            "children": [
+              { "name": "Aufstellen aus Text- und Geometrieaufgaben" },
+              { "name": "Lösungsarten (eine, keine, unendlich viele Lösungen)" },
+              { "name": "Einsetzungs- und Additionsverfahren" },
+              { "name": "Lösen mit Matrix-/Gauß-Verfahren (falls Kurs)" }
+            ]
+          },
+          {
+            "name": "Matrizen (wahlweise/Vertiefung)",
+            "children": [
+              { "name": "Matrixbegriffe" },
+              { "name": "Matrixaddition" },
+              { "name": "Skalarmultiplikation" },
+              { "name": "Matrixmultiplikation" },
+              { "name": "Anwendung auf LGS" },
+              { "name": "Einfache Transformationen" }
+            ]
+          },
+          {
+            "name": "Erweiterte Geometrie-Themen",
+            "children": [
+              { "name": "Komplexere Lagebeziehungen im Raum" },
+              { "name": "Spezielle Körper und Rotationskörper in Koordinaten" }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Stochastik / Statistik",
+        "children": [
+          {
+            "name": "Grundlagen der Wahrscheinlichkeitsrechnung",
+            "children": [
+              { "name": "Zufallsexperimente" },
+              { "name": "Ergebnisraum und Ereignisse" },
+              { "name": "Laplace-Experimente" },
+              { "name": "Allgemeine Wahrscheinlichkeitsmodelle" },
+              { "name": "Rechenregeln (Vereinigung, Schnitt, Komplement)" },
+              { "name": "Unabhängigkeit von Ereignissen" }
+            ]
+          },
+          {
+            "name": "Kombinatorik",
+            "children": [
+              { "name": "Pfadregel, Produkt- und Summenregel" },
+              { "name": "Permutationen" },
+              { "name": "Variationen" },
+              { "name": "Kombinationen" },
+              { "name": "Anwendung auf Zieh- und Anordnungsprobleme" }
+            ]
+          },
+          {
+            "name": "Diskrete Zufallsgrößen",
+            "children": [
+              { "name": "Begriff der Zufallsgröße" },
+              { "name": "Wahrscheinlichkeitsverteilung (Tabelle, Diagramm)" },
+              { "name": "Erwartungswert" },
+              { "name": "Varianz" },
+              { "name": "Standardabweichung" }
+            ]
+          },
+          {
+            "name": "Bernoulli-Kette und Binomialverteilung",
+            "children": [
+              { "name": "Bernoulli-Experiment" },
+              { "name": "Bernoulli-Kette" },
+              { "name": "Binomialverteilung" },
+              { "name": "Berechnung von P(X = k), P(X ≤ k), P(X ≥ k)" },
+              { "name": "Erwartungswert und Standardabweichung der Binomialverteilung" }
+            ]
+          },
+          {
+            "name": "Normalverteilung",
+            "children": [
+              { "name": "Eigenschaften der Normalverteilung" },
+              { "name": "Standardnormalverteilung" },
+              { "name": "Approximation der Binomialverteilung (falls Kurs)" },
+              { "name": "Berechnung von Wahrscheinlichkeiten mit Tabellen/Technik" }
+            ]
+          },
+          {
+            "name": "Beurteilende Statistik / Hypothesentests",
+            "children": [
+              { "name": "Stichproben und Schätzen eines Anteils" },
+              { "name": "Einstichproben-Signifikanztest (ein- und zweiseitig)" },
+              { "name": "Fehler 1. Art" },
+              { "name": "Fehler 2. Art" },
+              { "name": "Signifikanzniveau" },
+              { "name": "Ablehnungs- und Annahmebereich" },
+              { "name": "Interpretation von Testergebnissen im Kontext" }
+            ]
+          },
+          {
+            "name": "Deskriptive Statistik",
+            "children": [
+              { "name": "Datenerhebung, diskrete und stetige Daten" },
+              {
+                "name": "Lagemaße",
+                "children": [
+                  { "name": "Mittelwert" },
+                  { "name": "Median" },
+                  { "name": "Modus" }
+                ]
+              },
+              {
+                "name": "Streuungsmaße",
+                "children": [
+                  { "name": "Spannweite" },
+                  { "name": "Varianz" },
+                  { "name": "Standardabweichung" }
+                ]
+              },
+              {
+                "name": "Darstellung von Daten",
+                "children": [
+                  { "name": "Häufigkeitstabellen" },
+                  { "name": "Säulen- und Balkendiagramme" },
+                  { "name": "Kreisdiagramme" },
+                  { "name": "Histogramme" },
+                  { "name": "Boxplots" }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Erweiterte Stochastik-Themen",
+            "children": [
+              { "name": "Mehrstufige Zufallsexperimente (Baumdiagramm)" },
+              { "name": "Vierfeldertafel" },
+              { "name": "Bedingte Wahrscheinlichkeit" },
+              { "name": "Satz von Bayes" },
+              { "name": "Einfache Markov-Ketten (je nach Kurs)" }
+            ]
+          }
+        ]
+      }
+    ]
+  }

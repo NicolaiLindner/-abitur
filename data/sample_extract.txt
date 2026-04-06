@@ -1,0 +1,179 @@
+ 
+ 
+Mathematik 
+Abiturprüfung 2025 
+Prüfungsteil A 
+Arbeitszeit: 90 Minuten 
+Bei der Bearbeitung der Aufgaben dürfen keine Hilfsmittel  verwendet werden, 
+mit Ausnahme eines Rechtschreibwörterbuchs Deutsch, das nach Erklärung des 
+Verlags die aktuellen amtlichen Regeln vollständig umsetzt . 
+Zu den Themengebieten Analysis, Stochastik und Geometrie wählt der Fach-
+ausschuss jeweils eine Aufgabengruppe zur Bearbeitung aus.  Die zu einer  
+Aufgabengruppe gehörenden Aufgaben im Prüfungsteil  A dürfen nur in 
+Verbindung mit den zur selben Aufgabengruppe gehörenden Aufgaben im  
+Prüfungsteil  B bearbeitet werden.  
+_________________________________________  
+Name des Prüflings  
+Das Geheft mit den Aufgabenstellungen ist abzugeben.   
+2 
+Analysis 
+Aufgabengruppe 1 
+Diese Aufgaben dürfen nur in Verbindung mit den zur selben Aufgabengruppe 
+gehörenden Aufgaben im Prüfungsteil B bearbeitet werden.  
+BE  
+ 1 Gegeben ist die in { }IR \ 0  definierte Funktion 2
+1
+x
+f:x 1 + . 
+2 a) Geben Sie eine Gleichung der senkrechten und eine Gleichung der 
+waagerechten Asymptote des Graphen von f an.  
+3 b) Berechnen Sie den Wert des Integrals ( )
+2
+1
+f x dx∫ . 
+  
+5 2 Gegeben ist die in IR definierte Funktion 2xg:x x e − . Der Graph von g 
+besitzt genau einen Wendepunkt W. Bestimmen Sie rechnerisch die 
+x-Koordinate von W und beurteilen Sie, ob W oberhalb der x -Achse liegt.   
+  
+ 3 Abbildung 1 zeigt den Graphen 
+der in IR definierten Funktion f 
+mit ( ) ( )f x 3 cos x= ⋅ . 
+1 a) Geben Sie den Wert des 
+Integrals ( )
+π
+0
+f x dx∫  an. 
+4 b) Die in IR definierte 
+Funktion g ist gegeben durch 
+( ) ( )gx afx bx=⋅ +⋅  mit 
+reellen Zahlen a und b. Die 
+Punkte ( )0| 3−  und ( )3π
+24| π  liegen auf dem Graphen von g. Ermitteln 
+Sie a und b. 
+(Fortsetzung nächste Seite)   
+Abb. 1  
+3 
+5 4 Gegeben sind die in 0IR+  definierten Funktionen f 
+und g, wobei g die Umkehrfunktion von f ist. 
+Abbildung 2 zeigt die Graphen fG  von f und gG  
+von g. fG  und gG  schneiden sich nur im 
+Koordinatenursprung und im Punkt ( )( )SSx |f x . 
+Beurteilen Sie die folgende Aussage:  
+( ) ( )( ) ( )( )
+SSxx
+00
+g x f x dx 2 x f x dx− = ⋅−∫∫  
+20  
+  
+Abb. 2  
+4 
+Analysis 
+Aufgabengruppe 2 
+Diese Aufgaben dürfen nur in Verbindung mit den zur selben Aufgabengruppe 
+gehörenden Aufgaben im Prüfungsteil B bearbeitet werden.  
+BE  
+ 1 Gegeben ist die in IR definierte Funktion f mit ( ) 21
+2fx x 1= −+ . 
+2 a) Zeichnen Sie den Graphen von f für 3x3−≤ ≤  in ein Koordinatensystem 
+ein. 
+3 b) Es gibt genau eine positive reelle Zahl a, für die das Integral ( )
+a
+0
+f x dx∫  
+den Wert 0 hat. Berechnen Sie a.  
+  
+ 2 Betrachtet wird eine in IR definierte ganzrationale Funktion g. 
+2 a) Beschreiben Sie, wie man rechnerisch nachweisen kann, dass 2 eine 
+Wendestelle von g ist. 
+3 b) Der Punkt ( )2|3  ist der einzige Wendepunkt des Graphen von g. Die in 
+IR definierte Funktion h ist gegeben durch ( ) ( )h x g 2x 1= − . 
+Geben Sie die Koordinaten des Wendepunkts des Graphen von h an und 
+begründen Sie Ihre Angabe.  
+(Fortsetzung nächste Seite)    
+5 
+ 3 Gegeben ist die in IR definierte Funktion f mit ( ) 31
+4f x x 3x= − . 
+2 a) Für die zweite Ableitungsfunktion von f  gilt ( )f2 0′′ ≠ . Zeigen Sie, dass  2 
+eine Extremstelle von f ist. 
+3 b) Einer der Graphen I und II in Abbildung 1 ist der Graph einer Stamm -
+funktion von f. Geben Sie diesen Graphen an und begründen Sie Ihre 
+Angabe. 
+ 
+Abb. 1 
+  
+ 4 Gegeben ist die Funktion 
+g:x x 2 −  mit [ [x 2;∈ +∞ . 
+Abbildung 2 zeigt den Graphen G 
+von g sowie den Punkt ( )P 3|1 . Die 
+Gerade mit der Gleichung 11
+22yx= −  
+ist die T angente an G im Punkt  P und 
+hat mit  G nur den Punkt  P 
+gemeinsam.  
+1 a) Zeichnen Sie die Tangente in Abbildung 2 ein. 
+4 b) Betrachtet wird eine Gerade, die mit  G sowohl den Punkt  P als auch 
+einen weiteren Punkt gemeinsam hat. Geben Sie alle möglichen 
+Steigungen dieser Gerade an. 
+20  
+ 
+  
+Abb. 2  
+6 
+Stochastik 
+Aufgabengruppe 1  und Aufgabengruppe 2  
+ 
+ 
+BE  
+ Betrachtet wird ein Würfel, dessen Seiten mit den Zahlen von 1 bis 6 durch-
+nummeriert sind.  
+2 a) Der Würfel wird zweimal geworfen. Die Zufallsgröße  X gibt das Produkt der 
+dabei erzielten Zahlen an. Begründen Sie, dass ( ) ( )P X 10 P X 15= = =  gilt. 
+3 b) Nun wird der Würfel n- mal geworfen, wobei  n größer als  2 ist. Ermitteln Sie  
+einen Term, mit dem man die Wahrscheinlichkeit für das folgende Ereignis 
+berechnen kann: „Das Produkt der n erzielten Zahlen ist  2, 3 oder 5.“ 
+5  
+ 
+   
+7 
+Geometrie 
+Aufgabengruppe 1 
+Diese Aufgaben dürfen nur in Verbindung mit den zur selben Aufgabengruppe 
+gehörenden Aufgaben im Prüfungsteil B bearbeitet werden.  
+BE  
+ Die Abbildung zeigt den Würfel ABCDEFGH mit 
+( )A 3|2| 1 −  und ( )E 1|1|1 . 
+2 a) Zeigen Sie, dass der Würfel die Kantenlänge 3 
+besitzt. 
+3 b) Der Punkt S liegt so auf der Strecke [ ]AE , 
+dass die Pyramide ABCDS das Volumen 3 hat. 
+Bestimmen Sie die Koordinaten von S.  
+5  
+  
+ 
+8 
+Geometrie 
+Aufgabengruppe 2 
+Diese Aufgaben dürfen nur in Verbindung mit den zur selben Aufgabengruppe 
+gehörenden Aufgaben im Prüfungsteil B bearbeitet werden.  
+BE  
+ Die Abbildung zeigt einen Würfel 
+ABCDEFGH der Kantenlänge 4 in 
+einem Koordinatensystem. Drei 
+Seitenflächen dieses Würfels liegen 
+in Koordinatenebenen.  
+Die Ebene K enthält die  Punkte 
+( )A 0|0|0 , ( )B 4|0|0  und den 
+Mittelpunkt der Kante [ ]FG . 
+2 a) Die Ebene K teilt den Würfel in 
+zwei Teilkörper. Berechnen Sie 
+das Volumen des kleineren 
+Teilkörpers.  
+3 b) Eine zweite Ebene L enthält die 
+Punkte E und F sowie den 
+Mittelpunkt der Kante [ ]BC . 
+Zeichnen Sie die Schnittfigur dieser Ebene mit dem Würfel in die Abbildung 
+ein und geben Sie eine Gleichung der Schnittgerade der Ebenen K und L 
+an. 
+5  
+ 
